@@ -1,0 +1,1 @@
+Just an introductory app for MEAN stack
